@@ -3,11 +3,10 @@ title: Log Analytics の Auxiliary / Lake テーブルプランについて
 date: 2026/12/28 00:00:00
 tags:
   - Log Analytics
-  - Log Analytics
   - HowTo
 ---
 [更新履歴]
-- 2026/12/28 : ブログ公開
+- 2026/12/29 : ブログ公開
 
 
 こんにちは！ Azure Monitoring サポート チームの 塚本・大間知 です。
@@ -18,7 +17,7 @@ tags:
 ## 目次
 
 - Auxiliary / Lake プランとは
-- Auxiliary / Lake の設定方法
+- Auxiliary / Lake プランの設定方法
 - 制限事項と注意点
 - まとめ
 
@@ -148,7 +147,7 @@ Auxiliary / Lake プランのテーブルを含むクエリでは、対象テー
 | 変更方向 | 変更前に収集したログの検索方法 |
 | --- | --- |
 | Analytics → Auxiliary / Lake | Analytics プランの期間中に収集したデータも対話型クエリで検索できます。ただし、プラン変更前後の期間をまとめて検索すると、対象のログがすべて検索結果に表示されない場合があります。プラン変更前と変更後で期間を分けて検索してください。 |
-| Auxiliary / Lake → Analytics | Auxiliary / Lake プランの期間中に収集したデータは、Analytics プランへの変更後、通常の対話型クエリでは検索できない場合があります。対象のデータが検索結果に表示されない場合は、検索ジョブまたは `search` REST API を利用してください。 |
+| Auxiliary / Lake → Analytics | Auxiliary / Lake プランの期間中に収集したデータは、Analytics プランへの変更後、検索ジョブまたは `search` REST API を利用してください。 |
 
 詳細は、以下の公開情報をご参照ください。
 
